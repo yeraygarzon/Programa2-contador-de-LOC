@@ -2,8 +2,8 @@
 
 Aplicación de consola en C# que cuenta líneas de código por clase y método, calcula el tamaño total y aplica un estándar de conteo.
 
-- Estudiante: _________
-- Ficha / curso: _________
+- Estudiante: yeray garzon
+- Ficha / curso: 3171695
 
 ## Estructura
 - `docs/planeacion/`: requisitos, estimación y estándar de conteo
@@ -11,5 +11,4 @@ Aplicación de consola en C# que cuenta líneas de código por clase y método, 
 - `datos/Ejemplo.cs`: archivo de prueba con resultados conocidos
 - `src/`, `tests/`
 
-## Commits (uno por fase)
-`planeacion:`, `diseno:`, `codigo:`, `compilacion:`, `pruebas:`, `postmortem:`
+
